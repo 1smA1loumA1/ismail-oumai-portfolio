@@ -1,0 +1,97 @@
+/* App.css */
+.dark-blue-theme {
+  --primary-dark: #0a192f;
+  --secondary-dark: #112240;
+  --accent-blue: #64ffda;
+  --light-blue: #8892b0;
+  --lightest-blue: #ccd6f6;
+  --white: #e6f1ff;
+  
+  background-color: var(--primary-dark);
+  color: var(--white);
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Global text styling */
+.dark-blue-theme h1, 
+.dark-blue-theme h2, 
+.dark-blue-theme h3, 
+.dark-blue-theme h4, 
+.dark-blue-theme h5, 
+.dark-blue-theme h6 {
+  color: var(--lightest-blue);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 10px rgba(100, 255, 218, 0.1);
+}
+
+.dark-blue-theme p {
+  color: var(--light-blue);
+  font-size: 1.1rem;
+  font-weight: 300;
+}
+
+.dark-blue-theme a {
+  color: var(--accent-blue);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.dark-blue-theme a:hover {
+  color: var(--white);
+  text-shadow: 0 0 10px rgba(100, 255, 218, 0.5);
+}
+
+/* Button styles */
+.dark-blue-theme .btn-primary {
+  background: transparent;
+  border: 1px solid var(--accent-blue);
+  color: var(--accent-blue);
+  padding: 12px 28px;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.dark-blue-theme .btn-primary:hover {
+  background: rgba(100, 255, 218, 0.1);
+  box-shadow: 0 5px 15px rgba(100, 255, 218, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Card styles */
+.dark-blue-theme .card {
+  background: var(--secondary-dark);
+  border: 1px solid rgba(100, 255, 218, 0.1);
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.dark-blue-theme .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+  border-color: rgba(100, 255, 218, 0.3);
+}
+
+/* Scrollbar styling */
+.dark-blue-theme ::-webkit-scrollbar {
+  width: 8px;
+}
+
+.dark-blue-theme ::-webkit-scrollbar-track {
+  background: var(--primary-dark);
+}
+
+.dark-blue-theme ::-webkit-scrollbar-thumb {
+  background: var(--accent-blue);
+  border-radius: 4px;
+}
+
+.dark-blue-theme ::-webkit-scrollbar-thumb:hover {
+  background: #52e0c4;
+}

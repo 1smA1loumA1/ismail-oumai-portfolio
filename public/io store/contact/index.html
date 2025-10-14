@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - IO STORE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- 3D Header -->
+    <div class="headerContainer">
+        <div class="header">
+            <a href="../index.html" class="logo">
+                <i class="fas fa-gamepad logo-icon"></i>
+                <h1>IO STORE</h1>
+            </a>
+            <div class="headerLinks">
+                <a href="../index.html">Home</a>
+                <a href="../shop/index.html">Our Shop</a>
+                <a href="../product/index.html">Product Details</a>
+                <a href="index.html">Contact Us</a>
+                <button class="btn">Sign In</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="formContainer">
+        <form onsubmit="return validateForm(this)">
+            <h2>Get In Touch</h2>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Subject">
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </div>
+
+    <!-- 3D FOOTER  -->
+    <div class="footerContainer">
+        <div class="footer">
+            Copyright &copy; 2023 IO STORE Gaming. All rights reserved. | Premium Gaming Experience
+        </div>
+    </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
